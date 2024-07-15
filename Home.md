@@ -1,1 +1,3 @@
-Welcome to the shelly-collector wiki!
+Wiki zum SENEC-Collector:
+
+- [[Konfiguration über Umgebungsvariablen|Konfiguration]]
