@@ -1,3 +1,3 @@
-Wiki zum SENEC-Collector:
+Wiki zum Shelly-Collector:
 
 - [[Konfiguration über Umgebungsvariablen|Konfiguration]]
