@@ -18,6 +18,9 @@ Es folgt eine Auflistung der für den Shelly-Collector definierten Umgebungsvari
 
   Wie oft soll der aktuelle Messwert abgerufen werden? Der Standardwert von `5` ist ein guter Kompromiss, von dem nur in begründeten Fällen abgewichen werden sollte.
 
+- `SHELLY_GEN` (`1` oder `2`, standardmäßig `2`)
+
+  Zu welcher Generation gehört der verwendete Shelly? Je nach Wahl wird eine andere API genutzt. 
 
 ## Zugriff auf InfluxDB
 
@@ -46,6 +49,5 @@ Es folgt eine Auflistung der für den Shelly-Collector definierten Umgebungsvari
   Token für den Zugriff auf InfluxDB. Dieser Token muss in InfluxDB erstellt werden und die Berechtigung haben, Daten in den angegebenen Bucket zu **schreiben**.
 
 - `INFLUX_MEASUREMENT`
-
 
   Name des Measurements, das die Messwerte aufnehmen soll. Es werden immer die Fields `power` (Stromverbrauch, in Watt), `temp` (Temperatur, in °C) und `response_duration` (Dauer der Antwort, in ms) geschrieben.
