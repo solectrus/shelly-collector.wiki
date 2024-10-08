@@ -1,3 +1,1 @@
-Wiki zum Shelly-Collector:
-
-- [[Konfiguration über Umgebungsvariablen|Konfiguration]]
+Umgezogen zu https://docs.solectrus.de/referenz/shelly-collector/
